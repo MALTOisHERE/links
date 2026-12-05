@@ -144,6 +144,7 @@
       if (config.contact && config.contact.email) {
         icons.push(renderMailIcon(config.contact.email));
       }
+      socialList.innerHTML = "";
       if (icons.length === 0) {
         if (socialSection) socialSection.hidden = true;
       } else {
@@ -166,6 +167,7 @@
           return diff !== 0 ? diff : a.index - b.index;
         });
 
+      list.innerHTML = "";
       ordered.forEach(function (entry) {
         list.appendChild(renderLinkRow(entry.link));
       });
@@ -192,11 +194,28 @@
       });
   }
 
+  function showLoadError() {
+    const socialSection = document.getElementById("social-section");
+    if (socialSection) socialSection.hidden = true;
+
+    const list = document.getElementById("link-list");
+    if (list) {
+      list.innerHTML = "";
+      list.appendChild(
+        el("p", {
+          class: "load-error",
+          text: "Couldn't load links. Please refresh the page.",
+        })
+      );
+    }
+  }
+
   function init() {
     loadConfig()
       .then(render)
       .catch(function (err) {
         console.error(err);
+        showLoadError();
       });
   }
 

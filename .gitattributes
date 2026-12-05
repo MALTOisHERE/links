@@ -1,0 +1,25 @@
+# Normalize line endings for all text files, regardless of OS.
+* text=auto eol=lf
+
+# Source and config files
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.webmanifest text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+CNAME  text eol=lf
+LICENSE text eol=lf
+
+# Binary files: never diff, never normalize line endings
+*.woff  binary
+*.woff2 binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.svg   binary

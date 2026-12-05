@@ -134,11 +134,21 @@
     <main id="main">
       <div class="social-section" id="social-section">
         <p class="section-label">Find me on</p>
-        <div class="social-list" id="social-list" aria-label="Profiles"></div>
+        <div class="social-list" id="social-list" aria-label="Profiles">
+          <div class="loading-state" id="social-loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <span class="sr-only">Loading profiles…</span>
+          </div>
+        </div>
       </div>
 
       <section aria-label="Links">
-        <div class="link-list" id="link-list"></div>
+        <div class="link-list" id="link-list">
+          <div class="loading-state" id="link-list-loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <span class="sr-only">Loading links…</span>
+          </div>
+        </div>
         <noscript>
           <ul class="noscript-links">
             <li><a href="https://malto.icu">malto.icu</a></li>
