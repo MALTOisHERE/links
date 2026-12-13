@@ -70,16 +70,6 @@ links:
     url: "https://decrity.malto.icu"
     disabled: false
     
-  - name: "Blink Pro"
-    category: "Upgrade / subscribe"
-    url: "https://pay.malto.icu"
-    disabled: false
-
-  - name: "Public Assets"
-    category: "R2 Object Storage"
-    url: "https://assets.malto.icu/malto.svg"
-    disabled: false
-    
   - name: "Research Writeups"
     category: "Coming soon"
     url: ""
