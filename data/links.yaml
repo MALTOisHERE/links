@@ -69,6 +69,11 @@ links:
     category: "AI interaction firewall"
     url: "https://decrity.malto.icu"
     disabled: false
+
+  - name: "Draw & Remember"
+    category: "Game"
+    url: "https://draw.malto.icu/"
+    disabled: false
     
   - name: "Research Writeups"
     category: "Coming soon"
