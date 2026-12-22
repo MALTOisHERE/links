@@ -69,15 +69,10 @@ links:
     category: "AI interaction firewall"
     url: "https://decrity.malto.icu"
     disabled: false
-    
-  - name: "Blink Pro"
-    category: "Upgrade / subscribe"
-    url: "https://pay.malto.icu"
-    disabled: false
 
-  - name: "Public Assets"
-    category: "R2 Object Storage"
-    url: "https://assets.malto.icu/malto.svg"
+  - name: "Draw & Remember"
+    category: "Game"
+    url: "https://draw.malto.icu/"
     disabled: false
 
   - name: "CPTS Field Notes"
