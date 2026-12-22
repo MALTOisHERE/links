@@ -45,12 +45,12 @@ socials:
 # optional one-line subtitle (keep it short, it's shown under the
 # name, not a description).
 links:
-  - name: "malto.icu"
+  - name: "Portfolio"
     category: "Personal website"
     url: "https://malto.icu"
     disabled: false
 
-  - name: "blog.malto.icu"
+  - name: "Blog"
     category: "Writing & research"
     url: "https://blog.malto.icu"
     disabled: false
